@@ -1,5 +1,7 @@
 # Requirements
 
+At the beginning, this is focused on only group management.  Later, it may be able to a) send messages for yearly maintenance actions (clean members, project expiry)  b) creating the network drives and managing quotas itself - or at least making it easier.
+
 Supervisors / deputies
 * Log in and see groups owned, see current group members
   * See group members with inactive accounts
@@ -7,7 +9,7 @@ Supervisors / deputies
 * Log in and add a new member to a group.
 * Log in and add a deputy to a group.
 * Receive an email when a person has been added to a group from any of the other methods.
-* Request a new group
+* Request a new group.  Specify requested properties, gets sent to staff for approval.
 
 Users
 * Log in and view groups one is a member of.  Request to join a group.
