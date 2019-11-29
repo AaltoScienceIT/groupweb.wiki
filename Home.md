@@ -12,8 +12,8 @@ Supervisors / deputies
 * Request a new group.  Specify requested properties, gets sent to staff for approval.
 
 Users
-* Log in and view groups one is a member of.  Request to join a group.
-* Log in and view all existing groups and owners.  Click a button to request to join a group.  Supervisor gets email with a link to go to approve the joining.
+* Log in and view groups one is a member of.  Request to join a group, which gets sent to supervisor and deputies for approval.
+* Log in and view all existing groups and owners.  Learn what data is available and who one may need to collaborate with.
 * Log in and request a new group, indicating the supervisor.  Supervisor gets email to approve before the new group is created.
 
 All:
@@ -24,8 +24,10 @@ Staff
 * Create a new membership request which has to be acted on by the owners.
 
 Admin
-* Groups should have the following extra properties: data spaces (project, archive, scratch, current quota)
-* Export list of all existing groups, data spaces, and quotas
+* Groups should have the following extra properties: data spaces (project, archive, scratch, and quotas for each)
+* Export list of all existing groups, data spaces, and quotas.
+* Possibility for hooks to create and update these data spaces.  Could be a separate process, using the exports above.
+* Send periodic emails containing: current members (remove unneeded ones), current space used (remove unnecessary files), space used per user, etc.  Generating this data should *not* be a job of groupweb, but this data should be imported so that it can be inserted into these messages.
 
 Data models
 * Group: owner(s), deputies, members (straight from AD), expiry date, purpose, special notes.
