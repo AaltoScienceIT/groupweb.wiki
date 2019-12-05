@@ -31,3 +31,6 @@ Admin
 
 Data models
 * Group: owner(s), deputies, members (straight from AD), expiry date, purpose, special notes.
+
+# See also
+* Grouper: https://www.internet2.edu/products-services/trust-identity/grouper/ [diagram](https://spaces.at.internet2.edu/display/Grouper/Architectural+and+High-Level+Diagram)
